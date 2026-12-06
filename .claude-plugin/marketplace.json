@@ -1,0 +1,16 @@
+{
+  "name": "oie-agent-skills",
+  "owner": { "name": "Michael Lee Hobbs" },
+  "description": "Agent skills for Open Integration Engine and Mirth Connect.",
+  "plugins": [
+    {
+      "name": "mlh-oie",
+      "source": "./",
+      "strict": false,
+      "description": "Open Integration Engine and Mirth Connect: channel JavaScript review and plugin development.",
+      "license": "MIT",
+      "homepage": "https://github.com/MichaelLeeHobbs/oie-agent-skills",
+      "skills": ["./skills"]
+    }
+  ]
+}
